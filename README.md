@@ -1,6 +1,6 @@
 # Driving World Models Move the Camera, Not the Scene
 
-**Yuqiao Feng\*, Xiaoyu Ao\*** · Chongqing University · \*Equal contribution
+**Yuqiao Feng, Xiaoyu Ao** · Chongqing University
 
 [Project page](https://joefeng0571.github.io/retime-compose/) · [Paper (arXiv)](https://arxiv.org/abs/2611.15260) · Code (coming soon)
 
